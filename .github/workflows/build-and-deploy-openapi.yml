@@ -1,8 +1,5 @@
 name: Build & Deploy OpenAPI Github Page
-on:
-  push: 
-    tags:
-      - "v*"
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-22.04
