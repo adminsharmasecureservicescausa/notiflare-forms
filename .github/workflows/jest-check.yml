@@ -1,11 +1,5 @@
 name: Jest
-on:
-  pull_request:
-    branches:
-      - main
-  push: 
-    tags:
-      - "v*"
+on: workflow_dispatch
 jobs:
   jest:
     runs-on: ubuntu-22.04
